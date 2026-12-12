@@ -13,3 +13,4 @@ OUTPUT FORMAT:
 Return the output in JSON only according to the provided schema
 
 SUMMARY IS PROVIDED BY THE USER:
+{{SUMMARY}}
